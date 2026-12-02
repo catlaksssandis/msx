@@ -1,51 +1,26 @@
 
 {
-  "headline": "MSX CINEMA",
+  "headline": "MSX TEST",
   "menu": [
     {
-      "label": "LAMPA",
+      "icon": "movie",
+      "label": "TEST VIDEO",
       "data": {
         "type": "pages",
-        "pages": [
+        "template": {
+          "type": "separate",
+          "layout": "0,0,2,4",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass"
+        },
+        "items": [
           {
-            "items": [
-              {
-                "title": "LAMPA",
-                "action": "link:https://lampa.mx"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "label": "ZONA",
-      "data": {
-        "type": "pages",
-        "pages": [
+            "title": "VIDEO 1",
+            "action": "video:http://msx.benzac.de/media/video1.mp4"
+          },
           {
-            "items": [
-              {
-                "title": "ZONA",
-                "action": "link:https://zona.ru"
-              }
-            ]
-          }
-        ]
-      }
-    },
-    {
-      "label": "OTTPLAYER",
-      "data": {
-        "type": "pages",
-        "pages": [
-          {
-            "items": [
-              {
-                "title": "OTTPLAYER",
-                "action": "link:https://ottplayer.tv"
-              }
-            ]
+            "title": "VIDEO 2",
+            "action": "video:http://msx.benzac.de/media/video2.mp4"
           }
         ]
       }
