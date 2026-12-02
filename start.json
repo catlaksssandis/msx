@@ -1,6 +1,54 @@
 
 {
-  "name": "MSX Cinema",
-  "version": "1.0.0",
-  "parameter": "menu:https://catlaksssandis.github.io/msx/Data/menu.json"
+  "headline": "MSX CINEMA",
+  "menu": [
+    {
+      "label": "LAMPA",
+      "data": {
+        "type": "pages",
+        "pages": [
+          {
+            "items": [
+              {
+                "title": "LAMPA",
+                "action": "link:https://lampa.mx"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "ZONA",
+      "data": {
+        "type": "pages",
+        "pages": [
+          {
+            "items": [
+              {
+                "title": "ZONA",
+                "action": "link:https://zona.ru"
+              }
+            ]
+          }
+        ]
+      }
+    },
+    {
+      "label": "OTTPLAYER",
+      "data": {
+        "type": "pages",
+        "pages": [
+          {
+            "items": [
+              {
+                "title": "OTTPLAYER",
+                "action": "link:https://ottplayer.tv"
+              }
+            ]
+          }
+        ]
+      }
+    }
+  ]
 }
