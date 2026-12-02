@@ -15,8 +15,8 @@
         },
         "items": [
           {
-            "title": "LAMPA",
-            "action": "info:LAMPA"
+            "title": "Открыть LAMPA",
+            "action": "link:https://msx.benzac.de/info/"
           }
         ]
       }
@@ -34,8 +34,8 @@
         },
         "items": [
           {
-            "title": "ZONA",
-            "action": "info:ZONA"
+            "title": "Открыть ZONA",
+            "action": "link:https://msx.benzac.de/info/"
           }
         ]
       }
@@ -53,8 +53,8 @@
         },
         "items": [
           {
-            "title": "OTTPLAYER",
-            "action": "info:OTTPLAYER"
+            "title": "Открыть OTTPLAYER",
+            "action": "link:https://msx.benzac.de/info/"
           }
         ]
       }
