@@ -1,24 +1,22 @@
 
 {
-  "name": "MSX Cinema",
-  "version": "1.0.0",
-  "style": "overlay",
   "headline": "MSX CINEMA",
   "menu": [
     {
       "icon": "movie",
       "label": "LAMPA",
       "data": {
-        "pages": [
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,4,3",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass"
+        },
+        "items": [
           {
-            "items": [
-              {
-                "layout": "0,0,12,6",
-                "color": "msx-glass",
-                "headline": "LAMPA",
-                "text": "LAMPA portal"
-              }
-            ]
+            "title": "LAMPA",
+            "action": "info:LAMPA"
           }
         ]
       }
@@ -27,16 +25,17 @@
       "icon": "video",
       "label": "ZONA",
       "data": {
-        "pages": [
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,4,3",
+          "icon": "msx-white-soft:movie",
+          "color": "msx-glass"
+        },
+        "items": [
           {
-            "items": [
-              {
-                "layout": "0,0,12,6",
-                "color": "msx-glass",
-                "headline": "ZONA",
-                "text": "ZONA portal"
-              }
-            ]
+            "title": "ZONA",
+            "action": "info:ZONA"
           }
         ]
       }
@@ -45,16 +44,17 @@
       "icon": "live-tv",
       "label": "OTTPLAYER",
       "data": {
-        "pages": [
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,4,3",
+          "icon": "msx-white-soft:live-tv",
+          "color": "msx-glass"
+        },
+        "items": [
           {
-            "items": [
-              {
-                "layout": "0,0,12,6",
-                "color": "msx-glass",
-                "headline": "OTTPLAYER",
-                "text": "OTTPLAYER portal"
-              }
-            ]
+            "title": "OTTPLAYER",
+            "action": "info:OTTPLAYER"
           }
         ]
       }
