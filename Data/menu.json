@@ -1,3 +1,4 @@
+
 {
   "name": "MSX Cinema",
   "version": "1.0.0",
@@ -5,33 +6,57 @@
   "headline": "MSX CINEMA",
   "menu": [
     {
-      "id": "lampa",
       "icon": "movie",
       "label": "LAMPA",
       "data": {
-        "type": "pages",
-        "headline": "LAMPA",
-        "pages": []
+        "pages": [
+          {
+            "items": [
+              {
+                "layout": "0,0,12,6",
+                "color": "msx-glass",
+                "headline": "LAMPA",
+                "text": "LAMPA portal"
+              }
+            ]
+          }
+        ]
       }
     },
     {
-      "id": "zona",
       "icon": "video",
       "label": "ZONA",
       "data": {
-        "type": "pages",
-        "headline": "ZONA",
-        "pages": []
+        "pages": [
+          {
+            "items": [
+              {
+                "layout": "0,0,12,6",
+                "color": "msx-glass",
+                "headline": "ZONA",
+                "text": "ZONA portal"
+              }
+            ]
+          }
+        ]
       }
     },
     {
-      "id": "ottplayer",
       "icon": "live-tv",
       "label": "OTTPLAYER",
       "data": {
-        "type": "pages",
-        "headline": "OTTPLAYER",
-        "pages": []
+        "pages": [
+          {
+            "items": [
+              {
+                "layout": "0,0,12,6",
+                "color": "msx-glass",
+                "headline": "OTTPLAYER",
+                "text": "OTTPLAYER portal"
+              }
+            ]
+          }
+        ]
       }
     }
   ]
