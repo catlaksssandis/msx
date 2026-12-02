@@ -35,7 +35,7 @@
         "items": [
           {
             "title": "Открыть ZONA",
-            "action": "link:https://msx.benzac.de/info/"
+            "action": "link:https://zona.site"
           }
         ]
       }
@@ -54,7 +54,7 @@
         "items": [
           {
             "title": "Открыть OTTPLAYER",
-            "action": "link:https://msx.benzac.de/info/"
+            "action": "link:https://ottplayer.tv"
           }
         ]
       }
