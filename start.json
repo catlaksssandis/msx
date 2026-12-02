@@ -1,26 +1,60 @@
 
 {
-  "headline": "MSX TEST",
+  "name": "MSX CINEMA",
+  "version": "1.0.0",
+  "style": "overlay",
+  "headline": "MSX CINEMA",
   "menu": [
     {
       "icon": "movie",
-      "label": "TEST VIDEO",
+      "label": "LAMPA",
       "data": {
         "type": "pages",
         "template": {
           "type": "separate",
-          "layout": "0,0,2,4",
-          "icon": "msx-white-soft:movie",
+          "layout": "0,0,12,6",
           "color": "msx-glass"
         },
         "items": [
           {
-            "title": "VIDEO 1",
-            "action": "video:http://msx.benzac.de/media/video1.mp4"
-          },
+            "title": "OPEN LAMPA",
+            "action": "link:http://lampa.mx"
+          }
+        ]
+      }
+    },
+    {
+      "icon": "video",
+      "label": "ZONA",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,12,6",
+          "color": "msx-glass"
+        },
+        "items": [
           {
-            "title": "VIDEO 2",
-            "action": "video:http://msx.benzac.de/media/video2.mp4"
+            "title": "OPEN ZONA",
+            "action": "link:https://w1.zona.im"
+          }
+        ]
+      }
+    },
+    {
+      "icon": "live-tv",
+      "label": "OTTPLAYER",
+      "data": {
+        "type": "pages",
+        "template": {
+          "type": "separate",
+          "layout": "0,0,12,6",
+          "color": "msx-glass"
+        },
+        "items": [
+          {
+            "title": "OPEN OTTPLAYER",
+            "action": "link:https://widget.ottplayer.tv"
           }
         ]
       }
