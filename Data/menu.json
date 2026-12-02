@@ -16,7 +16,7 @@
         "items": [
           {
             "title": "Открыть LAMPA",
-            "action": "link:https://lampa.mx"
+            "action": "link:http://lampa.mx"
           }
         ]
       }
