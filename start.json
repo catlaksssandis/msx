@@ -1,8 +1,5 @@
 
 {
-  "name": "MSX CINEMA",
-  "version": "1.0.0",
-  "style": "overlay",
   "headline": "MSX CINEMA",
   "menu": [
     {
@@ -12,13 +9,14 @@
         "type": "pages",
         "template": {
           "type": "separate",
-          "layout": "0,0,12,6",
+          "layout": "0,0,4,3",
+          "icon": "msx-white-soft:movie",
           "color": "msx-glass"
         },
         "items": [
           {
-            "title": "OPEN LAMPA",
-            "action": "link:http://lampa.mx"
+            "title": "Открыть LAMPA",
+            "action": "link:https://lampa.mx"
           }
         ]
       }
@@ -30,13 +28,14 @@
         "type": "pages",
         "template": {
           "type": "separate",
-          "layout": "0,0,12,6",
+          "layout": "0,0,4,3",
+          "icon": "msx-white-soft:movie",
           "color": "msx-glass"
         },
         "items": [
           {
-            "title": "OPEN ZONA",
-            "action": "link:https://w1.zona.im"
+            "title": "Открыть ZONA",
+            "action": "link:https://zona.site"
           }
         ]
       }
@@ -48,13 +47,14 @@
         "type": "pages",
         "template": {
           "type": "separate",
-          "layout": "0,0,12,6",
+          "layout": "0,0,4,3",
+          "icon": "msx-white-soft:live-tv",
           "color": "msx-glass"
         },
         "items": [
           {
-            "title": "OPEN OTTPLAYER",
-            "action": "link:https://widget.ottplayer.tv"
+            "title": "Открыть OTTPLAYER",
+            "action": "link:https://ottplayer.tv"
           }
         ]
       }
